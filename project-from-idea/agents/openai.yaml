@@ -1,0 +1,8 @@
+interface:
+  display_name: "Project From Idea"
+  short_description: "Turns rough ideas into buildable product specs and execution plans."
+  brand_color: "#2563EB"
+  default_prompt: "Use $project-from-idea to turn my app idea into a complete AI-buildable project plan and then implement it."
+
+policy:
+  allow_implicit_invocation: true
